@@ -2,6 +2,10 @@
 if (keyboard_check_pressed(vk_escape)) {
     if (global.state == "playing") global.state = "pause";
     else if (global.state == "pause") global.state = "playing";
+	if (global.state == "pause" && keyboard_check_pressed(ord("M"))) {
+    salvar_run();
+    room_goto(rm_menu);
+} 
 }
 if (global.state == "pause" && keyboard_check_pressed(ord("M"))) room_goto(rm_menu);
 
@@ -62,7 +66,7 @@ if (spawn_timer <= 0 && instance_exists(obj_player)) {
             }
         }
     }
-}/// @description Inserir descrição aqui
+} // @description Inserir descrição aqui
 // Você pode escrever seu código neste editor
 
 

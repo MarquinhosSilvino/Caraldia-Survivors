@@ -40,7 +40,9 @@ card_x0 = (1280 - (3 * card_w + 2 * card_gap)) / 2;
 card_y  = 230;/// @description Inserir descrição aqui
 // Você pode escrever seu código neste editor
 
-
+personagens_init();
+global.run_coins = 0;
+global.coin_pity = 0;
 
 
 

@@ -29,6 +29,12 @@ if (instance_exists(obj_player)) {
     draw_text(640, 44, string_format(_s div 60, 2, 0) + ":" + string_replace_all(string_format(_s mod 60, 2, 0), " ", "0"));
     draw_set_halign(fa_left);
     draw_set_valign(fa_top);
+	
+	draw_set_halign(fa_right);
+draw_set_color(c_yellow);
+draw_text(1260, 34, "Moedas: " + string(global.run_coins));
+draw_set_color(c_white);
+draw_set_halign(fa_left);
 }
 
 // ---- tela de level up ----
@@ -84,11 +90,13 @@ if (global.state == "gameover") {
     draw_text_transformed(640, 300, "VOCÊ MORREU", 3.5, 3.5, 0);
     draw_set_color(c_white);
     draw_text(640, 390, "Enter: voltar ao menu");
+	draw_text(640, 430, "Moedas ganhas: " + string(global.last_run_coins) + "   Total: " + string(global.coins));
 }
 
 draw_set_color(c_white);
 draw_set_halign(fa_left);
 draw_set_valign(fa_top);
+
 
 
 

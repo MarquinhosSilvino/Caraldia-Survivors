@@ -4,7 +4,7 @@
 
 
 
-
+personagens_init();
 
 
 randomize();
@@ -25,7 +25,8 @@ my_prev = -1;
 
 acao = function(_i) {
     switch (_i) {
-        case 0: room_goto(rm_historia); break;
+        case 0: room_goto(rm_personagens); break;
+		case 2: room_goto(rm_arsenal); break;
         case 4: game_end(); break;
         default:
             aviso   = "Em breve...";

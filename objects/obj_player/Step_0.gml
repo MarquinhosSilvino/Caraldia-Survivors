@@ -13,21 +13,13 @@ x = clamp(x, radius, room_width - radius);
 y = clamp(y, radius, room_height - radius);
 
 if (invuln > 0) invuln--;
+if (hp < hp_max) hp = min(hp_max, hp + regen); 
 
 // disparo automático no inimigo mais próximo
 fire_timer--;
 if (fire_timer <= 0) {
-    var _alvo = instance_nearest(x, y, obj_enemy);
-    if (_alvo != noone && point_distance(x, y, _alvo.x, _alvo.y) <= range) {
-        var _b = instance_create_layer(x, y, "Instances", obj_bullet);
-        _b.dir = point_direction(x, y, _alvo.x, _alvo.y);
-        _b.dmg = dmg;
-        _b.spd = proj_speed;
-        fire_timer = fire_rate;
-    }
-}/// @description Inserir descrição aqui
-// Você pode escrever seu código neste editor
-
+    if (atacar()) fire_timer = fire_rate;
+}
 
 
 

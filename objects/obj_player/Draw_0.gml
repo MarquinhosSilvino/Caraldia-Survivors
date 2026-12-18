@@ -3,7 +3,7 @@ draw_set_alpha(_alpha);
 if (sprite_index != -1) {
     draw_self();
 } else {
-    draw_set_color(c_aqua);
+    draw_set_color(char_col);
     draw_circle(x, y, radius, false);
 }
 draw_set_alpha(1);
