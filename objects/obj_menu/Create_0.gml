@@ -11,7 +11,7 @@ randomize();
 display_set_gui_size(1280, 720);
 
 titulo  = "Caraldia Survivors";
-opcoes  = ["Jogar", "Opcoes", "Arsenal de armas", "Buffs de Zebedeu", "Sair"];
+opcoes  = ["Jogar", "Opcões", "Melhorias", "Arsenal de Zébedeu", "Sair"];
 sel     = 0;
 btn_w   = 440;
 btn_h   = 56;

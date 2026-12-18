@@ -1,3 +1,3 @@
 value  = 1;
-radius = 16
+radius = 14
 

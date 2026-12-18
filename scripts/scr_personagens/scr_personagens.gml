@@ -33,7 +33,7 @@ function personagens_init() {
           price: 0, unlocked: true, col: c_aqua, spr: -1 },
 
         // ---- BLOQUEADOS (nomes e poderes provisórios) ----
-        { name: "Silvo de Peyrac Peyran", desc: "(poder a definir)",
+        { name: "Silvo de Peyrac", desc: "(poder a definir)",
           atk: "basic", hp: 85, spd: 5.0, fire_rate: 35, dmg: 8, range: 600, proj_speed: 11,
           price: 100, unlocked: false, col: c_gray, spr: -1 },
 
@@ -41,7 +41,7 @@ function personagens_init() {
           atk: "basic", hp: 110, spd: 3.8, fire_rate: 55, dmg: 10, range: 600, proj_speed: 10,
           price: 200, unlocked: false, col: c_white, spr: -1 },
 
-        { name: "General Linguica", desc: "(poder a definir)",
+        { name: "General Linguiça", desc: "(poder a definir)",
           atk: "basic", hp: 90, spd: 3.8, fire_rate: 60, dmg: 12, range: 600, proj_speed: 9,
           price: 350, unlocked: false, col: c_purple, spr: -1 },
 

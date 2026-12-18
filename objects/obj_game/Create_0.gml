@@ -1,15 +1,23 @@
+
+personagens_init();
 display_set_gui_size(1280, 720);
-depth = 1000; // desenha o chão atrás de tudo
-
-global.state          = "playing"; // playing | levelup | pause | gameover
+depth = 1000;   // desenha o chão atrás de tudo
+ 
+// ----- estado global do jogo -----
+global.state          = "playing";   // playing | levelup | pause | gameover
 global.pending_levels = 0;
-global.time           = 0;         // em steps
-
+global.time           = 0;           // em steps
+global.run_coins      = 0;
+global.coin_pity      = 0;
+ 
+// ----- spawn de inimigos -----
 spawn_timer = 60;
 max_enemies = 300;
-choices     = [];
-
-// ---- POOL DE HABILIDADES (slots vazios por enquanto) ----
+ 
+// ----- level up -----
+choices = [];
+ 
+// POOL DE HABILIDADES (slots vazios por enquanto)
 // Para criar uma habilidade real, troque o corpo de apply.
 // Ex.: apply: function() { with (obj_player) fire_rate = max(10, fire_rate - 8); }
 skill_pool = [
@@ -17,8 +25,8 @@ skill_pool = [
     { name: "Habilidade 2", desc: "(slot vazio)", apply: function() { } },
     { name: "Habilidade 3", desc: "(slot vazio)", apply: function() { } }
 ];
-
-// sorteia até 3 habilidades diferentes e abre a tela
+ 
+// sorteia até 3 habilidades diferentes e abre a tela de escolha
 open_levelup = function() {
     choices = [];
     var _tmp = [];
@@ -31,30 +39,14 @@ open_levelup = function() {
     }
     global.state = "levelup";
 }
-
-// card layout
-card_w = 300;
-card_h = 260;
+ 
+// layout das cartas
+card_w   = 300;
+card_h   = 260;
 card_gap = 40;
-card_x0 = (1280 - (3 * card_w + 2 * card_gap)) / 2;
-card_y  = 230;/// @description Inserir descrição aqui
-// Você pode escrever seu código neste editor
-
-personagens_init();
-global.run_coins = 0;
-global.coin_pity = 0;
-
-
-
-
-
-
-
-
-
-
-
-
+card_x0  = (1280 - (3 * card_w + 2 * card_gap)) / 2;
+card_y   = 230;
+ 
 
 
 

@@ -12,16 +12,7 @@ if (_dist < obj_player.magnet) {
 if (_dist < obj_player.radius + radius) {
     obj_player.add_xp(value);
     instance_destroy();
-}/// @description Inserir descrição aqui
-// Você pode escrever seu código neste editor
-
-
-
-
-
-
-
-
+}
 
 
 
